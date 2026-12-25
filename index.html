@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="随手记">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>离线随手记 · PWA 示例</title>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <h1>离线随手记</h1>
+        <p class="subtitle">断网也能记，装到桌面像 App 一样打开</p>
+      </div>
+      <div class="header-actions">
+        <span id="net-status" class="badge">检测中</span>
+        <button id="install-btn" class="btn primary" hidden>安装到桌面</button>
+      </div>
+    </header>
+
+    <section class="composer">
+      <input id="note-input" type="text" placeholder="写点什么，回车保存…" maxlength="140" autocomplete="off">
+      <button id="add-btn" class="btn primary">添加</button>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>笔记</h2>
+        <span id="count" class="muted">0 条</span>
+      </div>
+      <ul id="note-list" class="list"></ul>
+    </section>
+
+    <footer class="footer">
+      <button id="notify-btn" class="btn ghost">测试通知</button>
+      <span id="sw-status" class="muted">Service Worker 未注册</span>
+    </footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
